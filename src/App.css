@@ -1,0 +1,87 @@
+:root {
+  --accent: #1aa33a;
+  --blue: #1f6feb;
+  --text: #111;
+  --muted: #444;
+  --border: #111;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: var(--text);
+}
+
+.page {
+  padding: 32px;
+}
+
+.sheet {
+  max-width: 820px;
+  margin: 0 auto;
+  border: 2px solid var(--border);
+  padding: 36px 44px;
+}
+
+.top-line {
+  height: 2px;
+  background: var(--border);
+  margin-bottom: 28px;
+}
+
+.name {
+  font-size: 44px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 6px 0 18px;
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.contact p {
+  margin: 4px 0;
+  color: var(--muted);
+}
+
+.section-title {
+  color: var(--accent);
+  font-size: 20px;
+  margin: 26px 0 10px;
+  font-weight: 700;
+}
+
+.skills-line {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.item-title {
+  margin: 0;
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.item-meta {
+  margin: 4px 0 10px;
+  color: var(--muted);
+}
+
+ul {
+  margin: 8px 0 10px 18px;
+}
+
+li {
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+.small-note {
+  color: var(--muted);
+}
